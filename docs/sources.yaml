@@ -1,0 +1,15 @@
+openstreetmap:
+  downloaded: '2026-11-02'
+  area: Chiang Mai Old City (moat square)
+  center_latlng:
+  - 18.7883
+  - 98.987
+  dist_m: 550
+  bbox:
+    min_lng: 98.9817973
+    min_lat: 18.7832849
+    max_lng: 98.9921249
+    max_lat: 18.7932032
+  attribution: © OpenStreetMap contributors
+  license: ODbL — https://www.openstreetmap.org/copyright
+  tool: osmnx 2.1.1

@@ -1,0 +1,21 @@
+# Stage D1 "Flunex City" map + network config (addendum v3.2).
+# Illustrative pipe network laid on real streets. NOT a water utility's pipes.
+
+area:
+  name: "Chiang Mai Old City (moat square)"   # shown on screen (user approved)
+  center: [18.7883, 98.9870]                  # lat, lng — Three Kings Monument
+  dist_m: 550                                 # half-size -> ~1.1 x 1.1 km box
+  network_type: drive
+
+map_out: data/map          # GeoJSON (streets, buildings) saved here
+sources_yaml: docs/sources.yaml
+
+network:
+  target_junctions: [30, 60]   # simplify street graph into this many junctions
+  roughness_C: 130
+  default_diameter_mm: 150     # scaled up for main roads (see build_city)
+  main_road_diameter_mm: 250
+  reservoir_edge: true         # one source at the network edge
+  sensors:
+    pressure: 6                # k-center on the pipe graph
+    flow_at_source: true       # 1 inflow flow sensor at the reservoir link

@@ -1,0 +1,26 @@
+# Sensor configurations to compare (addendum v3.1 section 5). Each lists which
+# nodes carry a pressure sensor and which carry a flow sensor. Accuracy per
+# config tells us whether flow sensors are worth buying.
+#
+# N1 is the system inflow point, so a flow meter there is the cheapest and most
+# natural to assume present.
+
+full:
+  pressure: [N1, N2, N3, N4, N5, N6, N7, N8, N9, N10]
+  flow:     [N1, N2, N3, N4, N5, N6, N7, N8, N9, N10]
+
+half:
+  pressure: [N1, N3, N5, N7, N9]
+  flow:     [N1]
+
+minimal:
+  pressure: [N1, N5, N9]
+  flow:     [N1]
+
+flow_only:
+  pressure: []
+  flow:     [N1, N2, N3, N4, N5, N6, N7, N8, N9, N10]
+
+pressure_only:
+  pressure: [N1, N2, N3, N4, N5, N6, N7, N8, N9, N10]
+  flow:     []

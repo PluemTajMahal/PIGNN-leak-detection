@@ -1,0 +1,30 @@
+seed: 1337
+n_scenarios: 10000
+no_leak_share: 0.15
+network_json: data/processed/city_network.json
+pattern_json: data/processed/demand_pattern.json
+out: data/processed/scenarios_city.npz
+leak:
+  cd: 0.75
+  hole_dia_mm:
+  - 3.0
+  - 12.0
+  gradual_severity:
+  - 0.2
+  - 1.0
+  gradual_share: 0.5
+demand:
+  node_jitter_std: 0.05
+  weekend_prob: 0.2857
+noise:
+  pressure_random_std_m: 0.1
+  pressure_sensor_bias_m: 0.1
+  flow_rel_std: 0.01
+split:
+  fractions:
+  - 0.7
+  - 0.15
+  - 0.15
+  unseen_pipes:
+  - 27
+  - 54
